@@ -41,8 +41,9 @@ spec:
     - configOverrides: {}
       enabled: true
       name: submariner-addon
+    # Enable siteconfig (disabled by default)
     - configOverrides: {}
-      enabled: false
+      enabled: true
       name: siteconfig
     - configOverrides: {}
       enabled: false
