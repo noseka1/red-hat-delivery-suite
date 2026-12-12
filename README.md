@@ -3,7 +3,7 @@
 This repository contains scripts, tools, and sample configurations used in Red Hat Services delivery projects. The repository is especially useful in these scenarios:
 * Configuration reference for customer environments
 * Building a lab environment for self-education
-* Reproducing production issues in an isolated lab environment
+* Building an isolated environment for reproducing production issues
 * Trying out proof-of-concept deployments and configurations
 * Creating customer demo and teaching sessions
 
