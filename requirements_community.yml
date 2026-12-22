@@ -7,7 +7,7 @@ roles:
 collections:
 - name: kubernetes.core
   src: https://github.com/ansible-collections/kubernetes.core
-  version: 6.3.0
+  version: 6.6.1
 
 - name: amazon.aws
   src: https://github.com/ansible-collections/amazon.aws
