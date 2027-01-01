@@ -26,7 +26,7 @@ class Graph(object):
         self.nodes = dict()
 
     def add_version(self, channel, version):
-        if not version in self.nodes:
+        if version not in self.nodes:
             node = Node(channel, version)
             self.nodes[version] = node
 
@@ -80,7 +80,7 @@ class Graph(object):
         return versions[-1]
 
     def find_upgrade_path(self, from_version, to_version):
-        if not from_version in self.nodes:
+        if from_version not in self.nodes:
             return False, []
 
         from_node = self.nodes[from_version]
